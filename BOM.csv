@@ -1,0 +1,13 @@
+part_id,subsystem,description,quantity,status,voltage_v,speed_rpm,unit_mass_g,mass_basis,unit_cost_eur,cost_basis,source_url,notes
+M-001,drivetrain,25 mm metal DC gearmotor,1,candidate,9-12,400,,Net mass unknown; gross listing 100 g,6.80,Prior quoted estimate; recheck,https://grobotronics.com/metal-gearmotor-25mm-400rpm-9-12v.html,400 rpm nominal at 12 V; operating torque curve pending
+M-002,steering,Waveshare MG996R,1,candidate,4.8-6,,55,Prior supplier-spec estimate; verify,,Unknown,https://grobotronics.com/servo-standard-11kg.cm-metal-gears-waveshare-mg996r.html,Check loaded steering torque and regulator current
+M-003,drivetrain,Differential assembly,1,design_pending,,,,CAD and hardware mass pending,,Unknown,,Open bevel-gear topology proposed
+M-004,mechanical,Wheels and tyres,4,design_pending,,,,Unknown,,Unknown,,70 mm preliminary diameter
+M-005,mechanical,Chassis and bodywork,1,design_pending,,,,CAD/slicer estimate pending,,Unknown,,Reserve lift interfaces
+M-006,mechanical,Suspension and bearings,1,design_pending,,,,Unknown,,Unknown,,Quantity represents assembly
+E-001,electronics,Drive motor driver,1,unselected,,,,Unknown,,Unknown,,Size from operating and transient current
+E-002,electronics,Battery and regulators,1,unselected,,,,Unknown,,Unknown,,Include battery in ground and takeoff budgets
+E-003,electronics,Vehicle control and wiring,1,unselected,,,,Unknown,,Unknown,,Low-voltage only
+A-001,aerial,Lift propulsion modules,4,deferred,,,,Unknown,,Unknown,,Do not select until ground mass established
+A-002,aerial,Flight controller and ESC,1,deferred,,,,Unknown,,Unknown,,Evaluate mass and interfaces later
+A-003,aerial,Guards and mounts,1,deferred,,,,Unknown,,Unknown,,Include installed mass

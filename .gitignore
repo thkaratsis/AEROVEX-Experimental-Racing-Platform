@@ -1,0 +1,21 @@
+# Python / IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+.env
+.env.*
+# CAD and slicer temporary files
+*.FCStd1
+*.FCStd.*
+*.blend1
+*.blend2
+*.bak
+# Local outputs and OS files
+.DS_Store
+Thumbs.db
+*.log
+simulation/results/local/
