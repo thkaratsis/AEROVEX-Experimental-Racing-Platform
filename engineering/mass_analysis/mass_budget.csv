@@ -1,0 +1,10 @@
+item,quantity,unit_mass_g,basis,status
+Drive motor,1,,Net mass not confirmed,pending
+Steering servo,1,55,Preliminary supplier specification,estimate
+Chassis and bodywork,1,,CAD/slicer estimate,pending
+Wheels and tyres,4,,Vendor or CAD estimate,pending
+Differential and shafts,1,,CAD and hardware estimates,pending
+Suspension and bearings,1,,CAD and hardware estimates,pending
+Battery and regulators,1,,Vendor estimate,pending
+Controller and wiring,1,,Vendor and CAD estimate,pending
+Fasteners,1,,Hardware estimate,pending
