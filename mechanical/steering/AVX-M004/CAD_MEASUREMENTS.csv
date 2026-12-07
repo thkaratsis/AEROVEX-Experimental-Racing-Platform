@@ -1,0 +1,26 @@
+feature,measured_value,unit,notes
+Kingpin spacing,190,mm,X +/-95
+Tie rod end spacing,172.840352,mm,X +/-86.420176
+Arm centre distance,25,mm,Both sides
+Arm bearing pocket diameter,12,mm,604ZZ nominal
+Arm seat depth,4,mm,Includes 0.5 entrance chamfer
+Arm thickness,5,mm,1 mm floor
+Arm housing OD,16,mm,2 mm nominal radial wall
+Tie rod pocket diameter,10,mm,623ZZ nominal
+Tie rod seat depth,4,mm,Includes 0.5 entrance chamfer
+Tie rod thickness,6,mm,2 mm floor
+Tie rod housing OD,15,mm,2.5 mm nominal radial wall
+Central pocket diameter,12,mm,604ZZ nominal
+Central seat depth,4,mm,Hub side
+Central circular housing OD,15,mm,Local arms/bosses extend further
+Central mount hole diameter,3,mm,X +/-7.5
+Central nominal ligament,0,mm,Tangent to bearing pocket before chamfer
+Slot width,5,mm,MR63ZZ 6 mm OD incompatible
+Slot overall length,13.395,mm,Approximate
+Axle outer holes,5.2,mm,4 mm pin fit unresolved
+Axle central hole,5,mm,4 mm pin fit unresolved
+Arm tie rod hole,3.2,mm,Pin fit TBD
+Tie rod middle hole,5,mm,Roller pin adapter TBD
+Assembly X envelope,206,mm,Static
+Assembly Y envelope,41.981623,mm,Static
+Assembly Z envelope,19.98,mm,Static

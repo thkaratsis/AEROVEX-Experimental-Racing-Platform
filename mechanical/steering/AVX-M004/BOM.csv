@@ -1,0 +1,16 @@
+local_part_id,description,quantity,status,notes
+M004-P01,Left steering arm,1,CAD only,Printed PETG candidate
+M004-P02,Right steering arm,1,CAD only,Mirrored
+M004-P03,Tie rod,1,CAD only,May be replaced with articulated links
+M004-P04,Front axle test reference,1,CAD only,Not final chassis
+M004-P05,Central connector,1,CAD only,Slot and ligament revisions required
+M004-H01,Round metal servo hub,1,reference,22 mm CAD OD; actual fit verify
+M004-H02,604ZZ bearing,3,proposed; 2 owned,4x12x4 mm
+M004-H03,623ZZ bearing,2,proposed,3x10x4 mm
+M004-H04,MR63ZZ roller,1,incompatible with current CAD,3x6x2.5 mm; resolve 5 mm slot
+M004-H05,4 mm steel kingpin or shoulder fastener,3,TBD,Axle locating fit and length TBD
+M004-H06,3 mm tie rod pins,2,TBD,Length and retention TBD
+M004-H07,Roller pin,1,TBD,Depends on roller
+M004-H08,Spacers and retention hardware,,TBD,Actual stack and quantities TBD
+M004-H09,Hub mounting fasteners,2,proposed,Thread and length TBD
+AVX-M002,MG996R servo,1,existing module reference,Do not duplicate in vehicle BOM
