@@ -1,0 +1,16 @@
+item,quantity,unit,specification,status
+Upper wishbone,2,pcs,Mirrored printed arm with reinforced connector,Preliminary CAD
+Lower wishbone,2,pcs,Mirrored printed arm with damper bracket,Preliminary CAD
+Steering knuckle,2,pcs,18 mm bearing housing,Redesign retention before manufacture
+Chassis pivot bracket,8,pcs,10.6 mm fork gap,Preliminary CAD
+Upper shock mount,2,pcs,7 mm fork gap,Preliminary CAD
+604ZZ bearing,4,pcs,4 x 12 x 4 mm,Nominal reference
+Captured spherical rod end,6,pcs,7.5 mm head OD; 3 mm ball bore; 18 mm length,Thread and articulation unconfirmed
+Coilover shock,2,pcs,43-50 mm eye distance; 11 mm spring OD,Author measurements; eyes TBD
+Wishbone pivot pin,8,pcs,3 mm nominal smooth shank,Length and retention TBD
+Damper pin,4,pcs,3 mm nominal,Eye size and length TBD
+Threaded stud and jam nut,4,sets,M3 provisional,Thread unconfirmed
+Wishbone threaded insert,4,pcs,M3 provisional,Manufacturer pilot and strength TBD
+Suspension ball fastener and spacer,4,sets,3 mm nominal,Retention redesign required
+Steering ball fastener and spacer,2,sets,3 mm nominal,Clamp stack TBD
+Chassis bracket fastener,16,pcs,3 mm nominal,Chassis interface TBD
