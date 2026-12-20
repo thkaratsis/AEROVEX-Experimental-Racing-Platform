@@ -1,0 +1,9 @@
+feature,axis,x_mm,y_mm,z_min_mm,z_max_mm,diameter_mm,recommendation,notes
+RH tower pad,Z,16.3741,-5.5,16,21,3.2,Use,X and Y are hole-centre coordinates; Z start/end
+RH tower pad,Z,16.3741,0,16,21,3.2,Optional/omit,X and Y are hole-centre coordinates; Z start/end
+RH tower pad,Z,16.3741,5.5,16,21,3.2,Use,X and Y are hole-centre coordinates; Z start/end
+LH tower pad,Z,-7.75,-21.13,16,20.5,3.2,Preferred single,Hole pitch 4.57; pad thickness 4.5
+LH tower pad,Z,-7.75,-16.56,16,20.5,3.2,Optional/omit,Hole pitch 4.57; pad thickness 4.5
+Motor base,Z,-6.76,42,16,24.5,3.2,Use after chassis fit,Vertical chassis mounting
+Motor base,Z,9.5,42,16,24.5,3.2,Use after chassis fit,Vertical chassis mounting
+Motor base,Z,25.75,42,16,24.5,3.2,Use after chassis fit,Vertical chassis mounting

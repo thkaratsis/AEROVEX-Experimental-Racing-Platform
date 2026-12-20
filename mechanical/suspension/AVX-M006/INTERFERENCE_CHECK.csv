@@ -1,0 +1,7 @@
+solid_index_A,solid_index_B,common_volume_mm3,interpretation
+3,14,6e-05,small knuckle/rod-end contact
+14,30,71.02123,right reference thread envelope
+15,28,0.28036,off-axis horn/left upper wishbone
+19,28,21.72724,off-axis horn/left upper fore bracket
+27,31,80.02486,left reference thread envelope
+29,34,28.50995,centered horn/servo shaft fit

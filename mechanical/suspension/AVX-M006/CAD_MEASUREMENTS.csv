@@ -1,0 +1,37 @@
+solid_index,component,solids,valid,xmin_mm,xmax_mm,ymin_mm,ymax_mm,zmin_mm,zmax_mm,volume_mm3,faces
+0,FR Upper wishbone connector,1,True,39.0,62.4933,-20.0,20.0,42.0,54.4616,4442.06693,38
+1,FR Lower wishbone connector,1,True,34.0,66.7922,-23.0,23.0,16.1474,38.7606,6964.34138,50
+2,FR Upper shock mounting plate (body under FR knuckle occurrence),1,True,13.0,33.0,-34.2,13.45,65.3,68.3,1810.09514,12
+3,FR Steering knuckle,1,True,69.0,90.0,-30.0,9.0,25.0,45.0,5236.24839,38
+4,FL Upper shock mounting plate (body under FR knuckle occurrence),1,True,-33.0,-13.0,-34.2,13.45,65.3,68.3,1810.09514,12
+5,FR Upper chassis bracket aft,1,True,33.0,50.5,-24.3,-6.7,40.0,56.0,1853.15822,21
+6,FR Upper chassis bracket fore,1,True,33.0,50.5,6.7,24.3,40.0,56.0,1853.15822,21
+7,FR Lower chassis bracket aft,1,True,28.0,45.5,-27.3,-9.7,16.0,32.0,1853.15822,21
+8,FR Lower chassis bracket fore,1,True,28.0,45.5,9.7,27.3,16.0,32.0,1853.15822,21
+9,FR 604ZZ outer,1,True,86.0,90.0,-6.0,6.0,29.0,41.0,402.12386,4
+10,FR 604ZZ inner,1,True,74.0,78.0,-6.0,6.0,29.0,41.0,402.12386,4
+11,FR Upper shock mount,1,True,10.0,24.0,-8.967,10.033,50.04,65.04,2550.29208,18
+12,FR Upper rod-end REF,1,True,65.5024,83.64,-5.062,2.438,46.0,54.0,468.41688,8
+13,FR Lower rod-end REF,1,True,69.6869,87.86,-2.438,5.062,16.0,24.0,468.24376,8
+14,FR Steering rod-end REF,1,True,60.055,78.617,-29.0866,-19.0732,38.9891,48.6215,468.53013,8
+15,FL Upper wishbone connector,1,True,-62.4933,-39.0,-20.0,20.0,42.0,54.4616,4442.06693,38
+16,FL Lower wishbone connector,1,True,-66.7922,-34.0,-23.0,23.0,16.1474,38.7606,6964.34138,50
+17,FL Steering knuckle,1,True,-90.0,-69.0,-30.0,9.0,25.0,45.0,5236.24839,38
+18,FL Upper chassis bracket aft,1,True,-50.5,-33.0,-24.3,-6.7,40.0,56.0,1853.15822,21
+19,FL Upper chassis bracket fore,1,True,-50.5,-33.0,6.7,24.3,40.0,56.0,1853.15822,21
+20,FL Lower chassis bracket aft,1,True,-45.5,-28.0,-27.3,-9.7,16.0,32.0,1853.15822,21
+21,FL Lower chassis bracket fore,1,True,-45.5,-28.0,9.7,27.3,16.0,32.0,1853.15822,21
+22,FL 604ZZ outer,1,True,-90.0,-86.0,-6.0,6.0,29.0,41.0,402.12386,4
+23,FL 604ZZ inner,1,True,-78.0,-74.0,-6.0,6.0,29.0,41.0,402.12386,4
+24,FL Upper shock mount,1,True,-24.0,-10.0,-8.967,10.033,50.04,65.04,2550.29208,18
+25,FL Upper rod-end REF,1,True,-83.64,-65.5024,-5.062,2.438,46.0,54.0,468.41688,8
+26,FL Lower rod-end REF,1,True,-87.86,-69.6869,-2.438,5.062,16.0,24.0,468.24376,8
+27,FL Steering rod-end REF,1,True,-78.25,-60.25,-27.75,-20.25,40.0,48.0,468.53013,8
+28,M002A Off-axis metal horn REF (check/remove),1,True,-48.5,-33.5,-4.5,31.0,37.1,43.1,1563.55183,26
+29,M002A Centered metal horn REF,1,True,-11.0,11.0,-8.0,14.0,37.1,45.1,1451.41581,10
+30,FR Steering tie-rod REF,1,True,7.8186,74.6962,-33.4895,-22.5904,40.6005,45.3048,473.64046,3
+31,FL Steering tie-rod REF,1,True,-74.6841,-7.8159,-33.4893,-22.5107,40.6006,45.4994,473.64046,3
+32,Dual servo horn adapter,1,True,-13.0,13.0,-37.0,14.0,31.1,37.1,4662.73186,16
+33,MG996R Servo housing REF,1,True,-9.75,9.95,-34.2,19.4,45.6,84.7,30167.37106,20
+34,MG996R Output shaft REF,1,True,-2.9,3.1,-0.05,5.95,41.8,45.6,107.44247,3
+35,Front servo base (source AVX-M007_Servo_Base v1),1,True,-33.0,33.0,-36.2,24.0,16.0,67.3,17644.19615,98
